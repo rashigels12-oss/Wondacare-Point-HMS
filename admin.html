@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>Admin Dashboard |WondaCare Point</title>
+
+    </head>
+    <body>
+        <div class="dashboard-container">
+            <aside class="sidebar">
+                <div class="brand">
+                    <h2>WondaCare</h2>
+                    <p>Point Hospital</p>
+                
+                </div>
+              <nav class="sidebar-nav">
+                <a href="admin.html" class="active">Dashboard</a>
+                <a href="patient.html">Patients</a>
+                <a href="">Doctors</a>
+                <a href="">Reports</a>
+                <a href="">Settings</a>
+            
+              </nav> 
+              <div class="sidebar-footer">
+                <a href="index.html">Back To Home</a>
+                <a href="login.html">Log Out</a>
+              </div>
+            </aside>
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome back! Manage your Hospital here</p>
+
+                </div>
+                <div class="admin-profile">
+                    <div class="profile-avatar">A</div>
+                    <div><h3>Adminstrator</h3><p>System Manager</p></div>
+                </div>
+            </header>
+            <!--HOSPITAL OVERVIEW-->
+            <section class="overview">
+                <h2>Hospital Overview</h2>
+                <div class="stats-grid">
+                    <article class="stat-card patients-card"><p>Total patients</p><h3>0</h3><span>Registered patients</span></article>
+                    <article class="stat-card doctors-card"><p>Total Doctors</p><h3>2</h3><span>Registered Doctors</span></article>
+                    <article class="stat-card appointment-card"><p>Total Appointment</p><h3>0</h3><span>Scheduled visits</span></article>
+                    <article class="stat-card pending-card"><p>Pending Requests</p><h3>0</h3><span>Awaiting review</span></article>
+                    
+                </div>
+            </section>
+            <section class="appointment-section">
+                <div class="section-heading">
+                    <div><h2>Recent Appointments</h2><p>Review appointments scheduled at the hospital</p></div>
+                    
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Patients</th>
+                                <th>Doctors</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           <!----Appointment records will be added later-->
+                           
+                        </tbody>
+
+                    </table>
+                    
+                </div>
+            </section>
+            <section class="quick-actions">
+                <h2>Management</h2>
+                <div class="action-grid">
+                    <a href="" class="action-card">
+                    <h3>Manage Patients</h3>
+                    <p>View and manage Patients information</p>
+                    </a>
+                    <a href="" class="action-card">
+                        <h3>Manage Doctors</h3>
+                        <p>Manage doctor profiles and availability</p>
+                    </a>
+                    <a href="" class="action-card">
+                        <h3>Manage Appointments</h3>
+                        <p>Review and organize hospital apointments</p>
+                    </a>
+                </div>
+            </section>
+            <footer class="dashboard-footer"><p>&copy; 2026 WondaCare Point Hospital.All rights reserved.</p></footer>
+        </main>
+        </div>
+    </body>
+</html>

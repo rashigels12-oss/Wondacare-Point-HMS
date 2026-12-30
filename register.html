@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> PATIENT REGISTRATION - WONDACARE POINT HMS</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <header class ="navbar">
+            <nav>
+                <a href="index.html" class="logo">WONDACARE POINT HMS</a>
+                <a href="index.html">Home</a>
+                </nav>
+                </header>
+                
+                <main class="register-container">
+                    <h1>Patient Registration</h1>
+                    <p>Create a new patient account to access our services.</p>
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" minlength="8" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" minlength="8" required>
+                        </div>
+                        <div class="form-group">
+                            <p id="feedback"></p>
+                        </div>
+                
+                        <button type="submit" class="btn btn-primary">REGISTER</button>
+                        <p class="login-prompt">Already have an account? <a href="login.html">Log in here</a>.</p>
+                    </form>
+                </main>
+                <footer>
+                    <p>&copy; 2026 Wondacare Point HMS. All rights reserved.</p>
+                </footer>
+                <script src="auth.js"></script>
+    </body>

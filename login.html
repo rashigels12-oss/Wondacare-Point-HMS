@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login| Wondacare Point HMS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h2>WONDACARE POINT HMS</h2>
+            <p>HOSPITAL MANAGEMENT SYSTEM</p>
+        </header>
+        <main class="login-container">
+            <h1>Welcome back</h1>
+            <p>Login to access your account.</p>
+
+            <form>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">Login As</label>
+                    <select id="role" name="role" required>
+                        <option value="">Select your role</option>
+                        <option value="patient">patient</option>
+                        <option value="admin">Administrator</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" type="submit">LOGIN</button>
+                
+            </form>
+            <P>Don't have an account?<a href="register.html">Register here</a></P>
+            <p><a href="index.html">BACK HOME</a></p>
+        </main>
+        <footer><p>&copy; 2026 Wondacare Point HMS.All rights reserved.</p></footer>
+    </body>
+</html>

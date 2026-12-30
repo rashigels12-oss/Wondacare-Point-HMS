@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+   <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Patient Dashboard |Wondacare Point</title>
+    <link rel="stylesheet" href="style.css">
+   </head> 
+   <body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>Wondacare</h2>
+                <p>Point Hospital</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="patient.html" class="active">Dashboard</a>
+                <a href="">My Apppointments</a>
+                <a href="">Book appointments</a>
+                <a href="">My Profile</a>
+                <a href="">Medical Records</a>
+                
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html">Back to home</a>
+                <a href="login.html">Log Out</a>
+
+            </div>
+        </aside>
+    
+    <main class="main-content">
+        <div>
+       <header  class="dashboard-header">
+        <p>Welcome back! Manage your healthcare here</p>
+       </div>
+       <div class="patient-profile">
+            <div class="profile-avatar">P</div>
+            <div>
+                <h3>Patient Name</h3>
+                <p>Registered Patient</p>
+            </div>
+       </div>
+       </header>
+       <section class="overview">
+        <h2>My Overview</h2>
+        <div class="stats-grid">
+        <article class="stat-card"><p>Your upcoming Appointments</p><h2>3</h2><span>Your Scheduled Visits</span></article>
+        <article class="stat-card"><p>Completed Appointments</p><h3>5</h3><span>Your Previous visits</span></article>
+        <article class="stat-card"><p>Pending Requests</p><h3>1</h3><span>Awaiting confirmation</span></article>
+        </div>
+       </section>
+       <section class="appointment-section">
+        <div class="section-heading">
+            <div><h2>My Upcoming Appointments</h2><p>Keep track of your scheduled visits</p></div>
+            <a href="">View All</a>
+            
+        </div>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Doctor</th>
+                        <th>Specialization</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dr.Amani Nahashon</td>
+                        <td>General Medicine</td>
+                        <td>26th Oct 2026</td>
+                        <td>09:00AM</td>
+                        <td><span class="status confirmed">Confirmed</span></td>
+                        
+                
+                    </tr>
+                    <tr>
+                        <td>Dr.Kansilla Davis</td>
+                        <td>Cardiology</td>
+                        <td>28th Oct 2026</td>
+                        <td>10:30AM</td>
+                        <td><span class="status pending">Pending</span></td>
+                        
+                    </tr>
+                
+                </tbody>
+            </table>
+        </div>
+
+       </section>
+       <section class="quick-actions">
+        <h2>Quick actions</h2>
+        <div class="action-grid">
+            <a href="" class="action-card"><h3>My Profile</h3><p>View and manage your personal information</p></a>
+            <a href="" class="action-card"><h3>Medical Records</h3><p>Access your medical information</p></a>
+        </div>
+       </section>
+       <footer class="dashboard-footer">
+        <p>&copy; 2026 Wondacare Point Hospital. All rights reserved</p>
+       </footer>
+    </main>
+    </div>
+   </body>
+</html>
+
+
